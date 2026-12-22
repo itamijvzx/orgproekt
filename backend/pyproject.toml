@@ -16,7 +16,7 @@ dependencies = [
   "pyotp==2.10.0",
   "python-multipart==0.0.32",
   "defusedxml==0.7.1",
-  "pypdf==6.21.4",
+  "pypdf==7.2.0",
   "google-genai==2.33.0",
   "onnxruntime==1.31.1",
   "tokenizers==0.23.3",
